@@ -52,6 +52,7 @@ enum class EventType(
     GENERIC_WARNING(46, "Generell advarsel"),
     GENERIC_ERROR(47, "Generell feil"),
     CPA_NOT_FOUND_ERROR(48, "CPA ikke funnet"),
+    RETRY_SKIPPED(49, "Rekjøring skippet"),
     ;
 
     companion object {
